@@ -182,6 +182,7 @@ paths:
                 description: Foreign Property Request
                 value:
                   $ref: ./examples/broughtForwardLosses/createBFLoss/create_request_foreign_property.json
+        required: true
       responses:
         "201":
           description: Success
@@ -527,6 +528,7 @@ paths:
                 description: Default Example
                 value:
                   $ref: ./examples/broughtForwardLosses/amendBFLoss/amend_request.json
+        required: true
       responses:
         "200":
           description: Success
@@ -1726,6 +1728,7 @@ paths:
                 description: Foreign Property Claim Request
                 value:
                   $ref: ./examples/lossClaims/createLossClaim/def1/request/foreign_property_claims.json
+        required: true
       responses:
         "201":
           description: Success
@@ -2941,6 +2944,7 @@ paths:
                 description: Given any tax year
                 value:
                   $ref: ./examples/lossClaims/amendLossClaimType/def1/request.json
+        required: true
       responses:
         "200":
           description: Success
